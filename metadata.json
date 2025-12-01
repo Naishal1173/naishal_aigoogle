@@ -1,0 +1,5 @@
+{
+  "name": "PDF Insight Bot",
+  "description": "An intelligent PDF Q&A chatbot powered by Gemini. Upload a document and get grounded, cited answers instantly.",
+  "requestFramePermissions": []
+}
